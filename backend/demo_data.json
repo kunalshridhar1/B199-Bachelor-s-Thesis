@@ -1,0 +1,191 @@
+{
+  "demoQuiz": {
+    "title": "Climate systems and feedback loops",
+    "summary": "The lecture explores how feedback loops shape Earth’s climate. Positive feedback amplifies a change, while negative feedback counteracts it. The ice–albedo effect illustrates amplification as melting ice exposes darker surfaces that absorb more solar energy. A warmer Earth also emits more infrared radiation, which counteracts some of the initial warming.",
+    "questions": [
+      {
+        "prompt": "What does a positive climate feedback do?",
+        "options": [
+          "Amplifies an initial change",
+          "Reverses any initial change",
+          "Stops all energy transfer",
+          "Makes changes independent of temperature"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Why does melting sea ice amplify warming?",
+        "options": [
+          "Dark ocean water absorbs more solar energy",
+          "Dark ocean water reflects more sunlight",
+          "Melting ice stops infrared radiation",
+          "Sea ice emits more carbon dioxide as it melts"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Which process counteracts some of the initial warming?",
+        "options": [
+          "A warmer Earth emits more infrared radiation",
+          "Snow and ice cover decrease",
+          "Darker surfaces absorb more sunlight",
+          "The surface reflects less solar energy"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "What does surface albedo describe?",
+        "options": [
+          "The fraction of incoming light a surface reflects",
+          "The concentration of carbon in the atmosphere",
+          "The amount of water stored as sea ice",
+          "The average temperature of ocean water"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Which example illustrates a negative feedback?",
+        "options": [
+          "An initial warming causes extra heat loss to space",
+          "Warming melts ice and increases solar absorption",
+          "Warming releases more greenhouse gas",
+          "A loss of snow darkens the ground and increases warming"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "How do sunlight and outgoing infrared radiation differ in the lecture’s example?",
+        "options": [
+          "Sunlight provides incoming energy, while infrared radiation can carry energy away",
+          "Both describe only the reflection of sunlight from ice",
+          "Infrared radiation provides the incoming sunlight in this example",
+          "Neither is involved in Earth’s energy balance"
+        ],
+        "correct": 0
+      }
+    ]
+  },
+  "reviewDemo": {
+    "title": "Solar energy and Earth’s radiation balance",
+    "summary": "Earth gains energy from sunlight and loses energy through infrared radiation. A surface with higher albedo reflects more incoming sunlight. A warmer surface emits more infrared radiation, which can counteract an initial warming.",
+    "sections": [
+      {
+        "title": "Incoming sunlight and reflectivity",
+        "summary": "Albedo measures how much incoming light is reflected. Ice is generally more reflective than exposed ocean water.",
+        "start": null
+      },
+      {
+        "title": "Outgoing radiation and feedback",
+        "summary": "A warm surface emits infrared radiation. Extra radiation to space can offset part of an initial warming.",
+        "start": null
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What does surface albedo describe?",
+        "options": [
+          "The fraction of incoming light a surface reflects",
+          "The concentration of carbon in the atmosphere",
+          "The amount of water stored as sea ice",
+          "The average temperature of ocean water"
+        ],
+        "correct": 0,
+        "kind": "multiple_choice",
+        "topic": "Albedo",
+        "difficulty": "foundational",
+        "explanation": "Albedo is the fraction of incoming light reflected by a surface."
+      },
+      {
+        "kind": "true_false",
+        "prompt": "A surface with higher albedo reflects more of the incoming sunlight.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correct": 0,
+        "topic": "Albedo",
+        "difficulty": "foundational",
+        "explanation": "Higher albedo means a larger share of the incoming light is reflected."
+      },
+      {
+        "prompt": "Why does melting sea ice amplify warming?",
+        "options": [
+          "Dark ocean water absorbs more solar energy",
+          "Dark ocean water reflects more sunlight",
+          "Melting ice stops infrared radiation",
+          "Sea ice emits more carbon dioxide as it melts"
+        ],
+        "correct": 0,
+        "kind": "multiple_choice",
+        "topic": "Albedo",
+        "difficulty": "intermediate",
+        "explanation": "Exposed dark water absorbs more sunlight than reflective ice, adding energy to the system."
+      },
+      {
+        "kind": "true_false",
+        "prompt": "Replacing bright ice with darker ocean water will decrease solar energy absorption.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correct": 1,
+        "topic": "Albedo",
+        "difficulty": "intermediate",
+        "explanation": "Darker water reflects less incoming light, increasing the energy absorbed."
+      },
+      {
+        "kind": "true_false",
+        "prompt": "Earth emits part of its energy as infrared radiation.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correct": 0,
+        "topic": "Radiation",
+        "difficulty": "foundational",
+        "explanation": "Infrared radiation is the main way Earth transfers energy to space."
+      },
+      {
+        "prompt": "How do sunlight and outgoing infrared radiation differ in the lecture’s example?",
+        "options": [
+          "Sunlight provides incoming energy, while infrared radiation can carry energy away",
+          "Both describe only the reflection of sunlight from ice",
+          "Infrared radiation provides the incoming sunlight in this example",
+          "Neither is involved in Earth’s energy balance"
+        ],
+        "correct": 0,
+        "kind": "multiple_choice",
+        "topic": "Radiation",
+        "difficulty": "foundational",
+        "explanation": "Incoming sunlight supplies energy, while outgoing infrared radiation transfers energy away."
+      },
+      {
+        "prompt": "Which process counteracts some of the initial warming?",
+        "options": [
+          "A warmer Earth emits more infrared radiation",
+          "Snow and ice cover decrease",
+          "Darker surfaces absorb more sunlight",
+          "The surface reflects less solar energy"
+        ],
+        "correct": 0,
+        "kind": "multiple_choice",
+        "topic": "Radiation",
+        "difficulty": "intermediate",
+        "explanation": "A warmer Earth emits more infrared radiation, which increases heat loss."
+      },
+      {
+        "kind": "true_false",
+        "prompt": "When warming causes more outgoing infrared radiation, the extra energy loss amplifies the warming.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correct": 1,
+        "topic": "Radiation",
+        "difficulty": "intermediate",
+        "explanation": "The extra energy loss counteracts part of the initial warming."
+      }
+    ]
+  },
+  "demoCourse": "Environmental Systems"
+}

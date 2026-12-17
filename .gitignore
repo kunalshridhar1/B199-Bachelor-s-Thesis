@@ -1,0 +1,18 @@
+# Local settings and runtime data
+.env
+.env.*
+!.env.example
+/data/
+
+# Generated files and local dependencies
+__pycache__/
+*.py[cod]
+.venv/
+node_modules/
+.DS_Store
+
+# Private thesis and submission files
+THESIS.md
+*.doc
+*.docx
+*.zip
